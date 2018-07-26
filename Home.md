@@ -48,7 +48,7 @@ We can create a task with no duration.
 To create a task we can either press `Alt+a` or click the add task button.
 And we will get this window
 
-![](https://s5.postimg.org/dtkblqqrr/Screenshot_2017-10-09_16-31-56.png)
+![](https://s5.postimg.cc/dtkblqqrr/Screenshot_2017-10-09_16-31-56.png)
 
 * You can set/unset the duration of the task, you can't add a duplicate task.
 * You can create the task for a different day.
