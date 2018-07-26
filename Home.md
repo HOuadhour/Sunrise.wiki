@@ -2,7 +2,7 @@
 
 Sunrise is a free schedule and to-do program written in `python` and `pyqt`.
 
-![](https://s5.postimg.org/i441ecmpz/Screenshot_2017-10-09_16-52-18.png)
+![](https://s5.postimg.cc/i441ecmpz/Screenshot_2017-10-09_16-52-18.png)
 
 ---
 # Features
@@ -59,7 +59,7 @@ And we will get this window
 To copy a task you have to select a task first, then either by pressing `Alt+c` or clicking the copy task button.
 And we will get this window.
 
-![](https://s5.postimg.org/bg7frqg2f/Screenshot_2017-10-09_17-48-34.png)
+![](https://s5.postimg.cc/bg7frqg2f/Screenshot_2017-10-09_17-48-34.png)
 
 * We select the destination date and add it to the list.
 * Select the method oc copying if the task exists.
@@ -73,7 +73,7 @@ To edit a task you have to select a task first, then either by pressing `Alt+e`,
 
 **You can change only the task name or the duration**
 
-![](https://s5.postimg.org/5f9qu9o6v/Screenshot_2017-10-09_17-31-43.png)
+![](https://s5.postimg.cc/5f9qu9o6v/Screenshot_2017-10-09_17-31-43.png)
 
 ---
 ## Remove a task
@@ -100,7 +100,7 @@ You can either by pressing `space` key, `Alt+t` or clicking the stop doing task 
     * Or we need to do is to press `Alt+i` or clicking I completed outside button.
     * And you will get this window
 
-    ![](https://s5.postimg.org/o8vjrm9nr/Screenshot_2017-10-09_18-11-14.png)
+    ![](https://s5.postimg.cc/o8vjrm9nr/Screenshot_2017-10-09_18-11-14.png)
     
     * We set the start time and complete time
     * If we have notes we can add them, and we click accept.
@@ -108,7 +108,7 @@ You can either by pressing `space` key, `Alt+t` or clicking the stop doing task 
 * #### Task completed inside
     * After the duration of the task has been passed, you will get a message telling you that your task has been completed, and you can enter notes if you have.
     
-    ![](https://s5.postimg.org/af772meif/Screenshot_2017-10-09_18-15-10.png)
+    ![](https://s5.postimg.cc/af772meif/Screenshot_2017-10-09_18-15-10.png)
 
 ### Task with no duration
 * #### Task completed outside
@@ -116,7 +116,7 @@ You can either by pressing `space` key, `Alt+t` or clicking the stop doing task 
     * Or we need to do is to press `Alt+i` or clicking I completed outside button.
     * And you will get this window
     
-    ![](https://s5.postimg.org/o8vjrm9nr/Screenshot_2017-10-09_18-11-14.png)
+    ![](https://s5.postimg.cc/o8vjrm9nr/Screenshot_2017-10-09_18-11-14.png)
     
     * We set the start time and complete time
     * If we have notes we can add them, and we click accept.
@@ -125,7 +125,7 @@ You can either by pressing `space` key, `Alt+t` or clicking the stop doing task 
     * We can either by pressing `Ctrl+space`, `Alt+f` or clicking the I finished it button.
     * We will get this window if we want to enter some notes.
 
-    ![](https://s5.postimg.org/af772meif/Screenshot_2017-10-09_18-15-10.png)
+    ![](https://s5.postimg.cc/af772meif/Screenshot_2017-10-09_18-15-10.png)
     
     * Also we can just leave the task, and tomorrow will be moved automatically to the completed task list (it must has an elapsed time).
 
@@ -133,7 +133,7 @@ You can either by pressing `space` key, `Alt+t` or clicking the stop doing task 
 ## Revive a task
 To revive a task we have first to show the completed task table from the preferences window
 
-![](https://s5.postimg.org/m4b6qrd8n/Screenshot_2017-10-09_18-26-06.png)
+![](https://s5.postimg.cc/m4b6qrd8n/Screenshot_2017-10-09_18-26-06.png)
 
 * Then we can double click the task from the **completed task table.**
 * Then just extend the duration if it has a duration or just start doing the task if it has no duration
